@@ -1,0 +1,16 @@
+NEXALEAD AI — SITE STATIQUE PRÊT À PUBLIER
+
+Contenu : index.html (page d’accueil) et NexaLead-AI.html (prototype).
+
+APERÇU LOCAL
+Ouvrez index.html dans un navigateur. Cliquez sur « Essayer le prototype » pour vérifier le lien vers l’application.
+
+PUBLICATION GRATUITE AVEC GITHUB PAGES
+1. Connectez-vous à GitHub et créez un dépôt public nommé nexalead-ai.
+2. Ajoutez les deux fichiers de ce dossier à la racine du dépôt; index.html doit rester à la racine.
+3. Dans le dépôt, ouvrez Settings > Pages.
+4. Dans Build and deployment, choisissez Deploy from a branch, puis la branche main et le dossier /(root), et enregistrez.
+5. Après publication, l’adresse sera affichée dans Settings > Pages; cela peut prendre quelques minutes.
+
+IMPORTANT
+Un site GitHub Pages est public. N’ajoutez aucun secret, mot de passe, fichier client ou donnée personnelle. Le prototype étant local, chaque visiteur garde ses propres contacts dans son navigateur; il n’y a ni compte ni synchronisation. L’assistant de démonstration ne contacte pas de modèle IA et n’envoie pas de message. Les liens de la page s’ouvrent dans le même dossier et sont déjà reliés.
