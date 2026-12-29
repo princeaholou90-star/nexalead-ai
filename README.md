@@ -2,21 +2,22 @@
 
 Prototype bilingue de suivi des prospects pour consultants et petites agences.
 
-## Accès
+## Démo GitHub Pages
 
-[Ouvrir le site](https://princeaholou90-star.github.io/nexalead-ai/) puis choisir « Ouvrir NexaLead ». Vous pouvez aussi ouvrir `index.html` localement.
+[Ouvrir le site](https://princeaholou90-star.github.io/nexalead-ai/) puis choisir « Ouvrir NexaLead ». La démo conserve les données dans le navigateur et utilise des modèles de texte locaux.
 
-## Utilisation
+## Serveur local et IA
 
-1. Ajoutez un prospect avec son statut, sa valeur et une date de relance facultative.
-2. Consultez le pipeline et les relances dues. Recherchez, filtrez ou triez les prospects.
-3. Choisissez un prospect et un modèle pour préparer un premier contact, une relance ou une demande de rendez-vous.
-4. Exportez un CSV pour un tableur ou un JSON pour restaurer vos données dans ce navigateur. L’import JSON ajoute les prospects à ceux déjà présents.
+Téléchargez et décompressez [NexaLead-serveur-local.zip](./NexaLead-serveur-local.zip). Dans le dossier extrait, lancez `node server.cjs` avec Node.js 18 ou plus récent, puis ouvrez http://127.0.0.1:8787. Le serveur enregistre les prospects sur disque. Un modèle Ollama local installé permet de générer des brouillons avec l’IA. Le guide inclus décrit le démarrage et les tests.
+
+## Fonctionnalités
+
+Suivi des prospects, statuts, valeurs, dates de relance, recherche, tri, brouillons FR/EN, export CSV et sauvegarde JSON.
 
 ## Limites
 
-Les données sont conservées dans le navigateur utilisé. Il n’y a pas de comptes, de synchronisation ni de sauvegarde serveur. Les brouillons utilisent des modèles locaux et aucun message n’est envoyé automatiquement. Aucun service d’IA externe n’est connecté. Utilisez des données fictives pour les essais et sauvegardez régulièrement vos données.
+Le serveur est individuel et local. Il ne fournit pas de comptes utilisateurs ni de synchronisation en ligne. GitHub Pages héberge uniquement la démo statique. Utilisez des données fictives pour les essais et sauvegardez régulièrement vos données.
 
 ## English
 
-Open the site and select “Open NexaLead”. Add and organize leads, schedule follow-ups, prepare drafts, and export CSV or JSON backups. Data stays in your browser. There are no accounts, cloud sync, or external AI services.
+The GitHub Pages demo runs in the browser. The downloadable local server adds disk persistence and optional Ollama-based drafting. It does not provide hosted accounts or cloud synchronization.
